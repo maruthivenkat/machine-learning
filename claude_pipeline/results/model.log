@@ -1,0 +1,197 @@
+INFO    Python 3.12.10 | scikit-learn 1.8.0 | xgboost 3.2.0 | shap 0.49.1
+INFO    768 patients, 34.9% with diabetes.
+INFO    Starting 40 runs in parallel.
+INFO    All runs finished in 1.7 minutes.
+INFO    Random Forest share=0.88 seed=0  CV log-loss raw 0.4767, calibrated 0.4826 -> left uncalibrated
+INFO    XGBoost       share=0.88 seed=0  CV log-loss raw 0.4666, calibrated 0.4762 -> left uncalibrated
+INFO    Random Forest share=0.88 seed=1  CV log-loss raw 0.4632, calibrated 0.4689 -> left uncalibrated
+INFO    XGBoost       share=0.88 seed=1  CV log-loss raw 0.4661, calibrated 0.4730 -> left uncalibrated
+INFO    Random Forest share=0.88 seed=2  CV log-loss raw 0.4754, calibrated 0.4804 -> left uncalibrated
+INFO    XGBoost       share=0.88 seed=2  CV log-loss raw 0.4630, calibrated 0.4736 -> left uncalibrated
+INFO    Random Forest share=0.88 seed=3  CV log-loss raw 0.4810, calibrated 0.4842 -> left uncalibrated
+INFO    XGBoost       share=0.88 seed=3  CV log-loss raw 0.4724, calibrated 0.4821 -> left uncalibrated
+INFO    Random Forest share=0.88 seed=4  CV log-loss raw 0.4768, calibrated 0.4791 -> left uncalibrated
+INFO    XGBoost       share=0.88 seed=4  CV log-loss raw 0.4746, calibrated 0.4806 -> left uncalibrated
+INFO    Random Forest share=0.78 seed=0  CV log-loss raw 0.4898, calibrated 0.4935 -> left uncalibrated
+INFO    XGBoost       share=0.78 seed=0  CV log-loss raw 0.4892, calibrated 0.5001 -> left uncalibrated
+INFO    Random Forest share=0.78 seed=1  CV log-loss raw 0.4771, calibrated 0.4750 -> calibrated
+INFO    XGBoost       share=0.78 seed=1  CV log-loss raw 0.4823, calibrated 0.4838 -> left uncalibrated
+INFO    Random Forest share=0.78 seed=2  CV log-loss raw 0.4751, calibrated 0.4779 -> left uncalibrated
+INFO    XGBoost       share=0.78 seed=2  CV log-loss raw 0.4714, calibrated 0.4820 -> left uncalibrated
+INFO    Random Forest share=0.78 seed=3  CV log-loss raw 0.4839, calibrated 0.4910 -> left uncalibrated
+INFO    XGBoost       share=0.78 seed=3  CV log-loss raw 0.4827, calibrated 0.4884 -> left uncalibrated
+INFO    Random Forest share=0.78 seed=4  CV log-loss raw 0.4654, calibrated 0.4689 -> left uncalibrated
+INFO    XGBoost       share=0.78 seed=4  CV log-loss raw 0.4567, calibrated 0.4630 -> left uncalibrated
+INFO    Random Forest share=0.62 seed=0  CV log-loss raw 0.4716, calibrated 0.4727 -> left uncalibrated
+INFO    XGBoost       share=0.62 seed=0  CV log-loss raw 0.4567, calibrated 0.4640 -> left uncalibrated
+INFO    Random Forest share=0.62 seed=1  CV log-loss raw 0.4676, calibrated 0.4748 -> left uncalibrated
+INFO    XGBoost       share=0.62 seed=1  CV log-loss raw 0.4592, calibrated 0.4681 -> left uncalibrated
+INFO    Random Forest share=0.62 seed=2  CV log-loss raw 0.4807, calibrated 0.4895 -> left uncalibrated
+INFO    XGBoost       share=0.62 seed=2  CV log-loss raw 0.4703, calibrated 0.4812 -> left uncalibrated
+INFO    Random Forest share=0.62 seed=3  CV log-loss raw 0.4934, calibrated 0.5011 -> left uncalibrated
+INFO    XGBoost       share=0.62 seed=3  CV log-loss raw 0.4953, calibrated 0.5021 -> left uncalibrated
+INFO    Random Forest share=0.62 seed=4  CV log-loss raw 0.4637, calibrated 0.4670 -> left uncalibrated
+INFO    XGBoost       share=0.62 seed=4  CV log-loss raw 0.4546, calibrated 0.4634 -> left uncalibrated
+INFO    Random Forest share=0.45 seed=0  CV log-loss raw 0.4936, calibrated 0.5040 -> left uncalibrated
+INFO    XGBoost       share=0.45 seed=0  CV log-loss raw 0.4966, calibrated 0.5097 -> left uncalibrated
+INFO    Random Forest share=0.45 seed=1  CV log-loss raw 0.4611, calibrated 0.4642 -> left uncalibrated
+INFO    XGBoost       share=0.45 seed=1  CV log-loss raw 0.4478, calibrated 0.4484 -> left uncalibrated
+INFO    Random Forest share=0.45 seed=2  CV log-loss raw 0.5202, calibrated 0.5253 -> left uncalibrated
+INFO    XGBoost       share=0.45 seed=2  CV log-loss raw 0.5314, calibrated 0.5359 -> left uncalibrated
+INFO    Random Forest share=0.45 seed=3  CV log-loss raw 0.4975, calibrated 0.5008 -> left uncalibrated
+INFO    XGBoost       share=0.45 seed=3  CV log-loss raw 0.4958, calibrated 0.5075 -> left uncalibrated
+INFO    Random Forest share=0.45 seed=4  CV log-loss raw 0.4770, calibrated 0.4834 -> left uncalibrated
+INFO    XGBoost       share=0.45 seed=4  CV log-loss raw 0.4802, calibrated 0.4866 -> left uncalibrated
+INFO    Saved results\fig_confusion_matrices.png
+INFO    Saved results\fig_decision_curves.png
+INFO    Saved results\fig_reliability.png
+INFO    Saved results\fig_metrics_by_share.png
+INFO    Saved results\fig_learning_curves.png
+INFO    Saved results\fig_partial_dependence_forest.png
+INFO    Saved results\fig_shap_xgboost.png
+INFO    Test net_benefit, mean and SD over seeds:
+                            mean    std
+model         train_share              
+Random Forest 0.45         0.261  0.003
+              0.62         0.254  0.004
+              0.78         0.252  0.012
+              0.88         0.254  0.009
+XGBoost       0.45         0.258  0.006
+              0.62         0.252  0.006
+              0.78         0.254  0.011
+              0.88         0.249  0.007
+INFO    Test net_benefit_refer_all, mean and SD over seeds:
+                            mean  std
+model         train_share            
+Random Forest 0.45         0.220  0.0
+              0.62         0.219  0.0
+              0.78         0.219  0.0
+              0.88         0.213  0.0
+XGBoost       0.45         0.220  0.0
+              0.62         0.219  0.0
+              0.78         0.219  0.0
+              0.88         0.213  0.0
+INFO    Test cost_per_100, mean and SD over seeds:
+                             mean    std
+model         train_share               
+Random Forest 0.45         44.539  1.501
+              0.62         47.808  1.916
+              0.78         48.402  5.849
+              0.88         44.946  4.394
+XGBoost       0.45         46.147  2.774
+              0.62         48.425  3.236
+              0.78         47.456  5.635
+              0.88         47.742  3.366
+INFO    Test sensitivity, mean and SD over seeds:
+                            mean    std
+model         train_share              
+Random Forest 0.45         0.957  0.013
+              0.62         0.925  0.027
+              0.78         0.925  0.019
+              0.88         0.944  0.026
+XGBoost       0.45         0.939  0.017
+              0.62         0.914  0.032
+              0.78         0.922  0.035
+              0.88         0.925  0.028
+INFO    Test specificity, mean and SD over seeds:
+                            mean    std
+model         train_share              
+Random Forest 0.45         0.431  0.034
+              0.62         0.465  0.072
+              0.78         0.456  0.108
+              0.88         0.462  0.097
+XGBoost       0.45         0.454  0.054
+              0.62         0.487  0.037
+              0.78         0.480  0.076
+              0.88         0.469  0.062
+INFO    Test mcc, mean and SD over seeds:
+                            mean    std
+model         train_share              
+Random Forest 0.45         0.406  0.018
+              0.62         0.398  0.031
+              0.78         0.389  0.078
+              0.88         0.415  0.059
+XGBoost       0.45         0.404  0.034
+              0.62         0.403  0.006
+              0.78         0.406  0.054
+              0.88         0.398  0.035
+INFO    Test roc_auc, mean and SD over seeds:
+                            mean    std
+model         train_share              
+Random Forest 0.45         0.828  0.020
+              0.62         0.819  0.013
+              0.78         0.818  0.029
+              0.88         0.818  0.042
+XGBoost       0.45         0.826  0.020
+              0.62         0.816  0.016
+              0.78         0.819  0.023
+              0.88         0.823  0.024
+INFO    Test log_loss, mean and SD over seeds:
+                            mean    std
+model         train_share              
+Random Forest 0.45         0.485  0.015
+              0.62         0.494  0.018
+              0.78         0.497  0.033
+              0.88         0.489  0.041
+XGBoost       0.45         0.491  0.029
+              0.62         0.497  0.020
+              0.78         0.492  0.031
+              0.88         0.483  0.027
+INFO    Test brier, mean and SD over seeds:
+                            mean    std
+model         train_share              
+Random Forest 0.45         0.161  0.007
+              0.62         0.164  0.007
+              0.78         0.165  0.013
+              0.88         0.163  0.018
+XGBoost       0.45         0.163  0.013
+              0.62         0.165  0.009
+              0.78         0.162  0.012
+              0.88         0.159  0.013
+INFO    What the training share changes (45% -> 88%):
+INFO      Random Forest roc_auc      0.828 (SD 0.020) -> 0.818 (SD 0.042): change is within the seed SD
+INFO      Random Forest log_loss     0.485 (SD 0.015) -> 0.489 (SD 0.041): change is within the seed SD
+INFO      Random Forest cost_per_100 44.539 (SD 1.501) -> 44.946 (SD 4.394): change is within the seed SD
+INFO      XGBoost       roc_auc      0.826 (SD 0.020) -> 0.823 (SD 0.024): change is within the seed SD
+INFO      XGBoost       log_loss     0.491 (SD 0.029) -> 0.483 (SD 0.027): change is within the seed SD
+INFO      XGBoost       cost_per_100 46.147 (SD 2.774) -> 47.742 (SD 3.366): change is within the seed SD
+INFO    A higher share also shrinks the test set, so its estimates get noisier:
+             n_train  n_test
+train_share                 
+0.45             345     423
+0.62             476     292
+0.78             599     169
+0.88             675      93
+INFO    Run time: 1.9 minutes (limit 10).
+INFO    Over-fitting check, mean over seeds. Validation folds were also used for tuning, so validation log-loss is somewhat optimistic.
+                           cv_train_log_loss  cv_val_log_loss    gap
+model         train_share                                           
+Random Forest 0.45                     0.306            0.490  0.184
+              0.62                     0.313            0.475  0.163
+              0.78                     0.322            0.478  0.156
+              0.88                     0.281            0.475  0.194
+XGBoost       0.45                     0.368            0.490  0.123
+              0.62                     0.357            0.467  0.110
+              0.78                     0.373            0.476  0.104
+              0.88                     0.374            0.469  0.095
+INFO    Mean over all shares and seeds (cv_ = training rows, the rest = test rows):
+model                     Random Forest  XGBoost
+cv_train_log_loss                 0.305    0.368
+cv_val_log_loss                   0.479    0.476
+cv_net_benefit                    0.260    0.257
+cv_net_benefit_refer_all          0.219    0.219
+net_benefit                       0.255    0.253
+net_benefit_refer_all             0.218    0.218
+net_benefit_refer_none            0.000    0.000
+cost_per_100                     46.424   47.442
+cost_per_100_refer_all           65.190   65.190
+cost_per_100_refer_none         174.049  174.049
+sensitivity                       0.938    0.925
+specificity                       0.454    0.473
+INFO    Random Forest: training log-loss 0.305, validation log-loss 0.479, test net benefit 0.255, test cost per 100 patients 46.4
+INFO    XGBoost: training log-loss 0.368, validation log-loss 0.476, test net benefit 0.253, test cost per 100 patients 47.4
+INFO    Rule: highest mean cross-validated net benefit at 0.167. Log-loss and test scores do not pick the model.
+INFO    CV net benefit: Random Forest 0.2601, XGBoost 0.2567, refer everyone 0.2185, refer nobody 0.
+INFO    Paired lead of Random Forest: +0.0034 (SD 0.0058); ahead in 15 of 20 runs.
+INFO    The lead is within one SD of the paired differences: treat the models as close to tied.
+INFO    MODEL I WOULD USE: Random Forest, referring at predicted risk >= 0.167

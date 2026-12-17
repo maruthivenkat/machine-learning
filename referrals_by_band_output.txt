@@ -1,0 +1,23 @@
+        model   input     band  decisions  diabetic  missed_share  healthy  healthy_referred_share
+Random Forest glucose    0-100       1190       105         0.457     1085                   0.196
+Random Forest glucose  100-120       1218       317         0.079      901                   0.537
+Random Forest glucose  120-140       1005       366         0.027      639                   0.883
+Random Forest glucose  140-160        615       311         0.000      304                   0.967
+Random Forest glucose 160-1000        610       520         0.000       90                   1.000
+      XGBoost glucose    0-100       1190       105         0.629     1085                   0.187
+      XGBoost glucose  100-120       1218       317         0.073      901                   0.536
+      XGBoost glucose  120-140       1005       366         0.049      639                   0.822
+      XGBoost glucose  140-160        615       311         0.000      304                   0.905
+      XGBoost glucose 160-1000        610       520         0.000       90                   1.000
+Random Forest     age     0-25       1409       224         0.179     1185                   0.329
+Random Forest     age    25-30       1171       362         0.122      809                   0.499
+Random Forest     age    30-40       1018       466         0.015      552                   0.723
+Random Forest     age    40-50        769       396         0.018      373                   0.839
+Random Forest     age   50-200        512       254         0.012      258                   0.946
+      XGBoost     age     0-25       1409       224         0.223     1185                   0.293
+      XGBoost     age    25-30       1171       362         0.135      809                   0.489
+      XGBoost     age    30-40       1018       466         0.013      552                   0.725
+      XGBoost     age    40-50        769       396         0.030      373                   0.820
+      XGBoost     age   50-200        512       254         0.024      258                   0.907
+Random Forest: referred 0.687 of all decisions, missed 0.059 of diabetic, referred 0.551 of healthy; median glucose of the missed 95, of the referred diabetic 144
+XGBoost: referred 0.669 of all decisions, missed 0.073 of diabetic, referred 0.530 of healthy; median glucose of the missed 95, of the referred diabetic 144

@@ -1,0 +1,10 @@
+column,original_numeric,converted,set_missing,missing_token,invalid_format,out_of_range,zero_missing,missing_rule
+Pregnancies,708,43,25,25,0,0,0,"Missing tokens; invalid formats; outside [0, 17]; zero retained if in range"
+glucose_level (mg/dL),676,66,39,34,0,0,5,"Missing tokens; invalid formats; outside [0, 199]; zero is physiologically implausible and set to missing"
+Blood Pressure,679,76,63,21,0,9,33,"Missing tokens; invalid formats; outside [0, 122]; zero is physiologically implausible and set to missing"
+SKIN_THICKNESS,776,0,230,0,0,0,230,"Missing tokens; invalid formats; outside [0, 99]; zero is physiologically implausible and set to missing"
+Insulin (mu U/ml),713,16,416,47,0,0,369,"Missing tokens; invalid formats; outside [0, 846]; zero is physiologically implausible and set to missing"
+BMI,670,85,31,21,0,0,10,"Missing tokens; invalid formats; outside [0, 67.1]; zero is physiologically implausible and set to missing"
+Diabetes_Pedigree_Func,657,119,0,0,0,0,0,"Missing tokens; invalid formats; outside [0.078, 2.42]; zero retained if in range"
+Age,776,0,2,0,0,2,0,"Missing tokens; invalid formats; outside [1, 120]; zero retained if in range"
+Outcome / Target,450,326,0,0,0,0,0,"Only 0/1, true/false, yes/no, pos/neg, positive/negative accepted"

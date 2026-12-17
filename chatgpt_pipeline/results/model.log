@@ -1,0 +1,318 @@
+INFO | Starting Random Forest vs XGBoost.
+INFO | Referral threshold: 0.166667
+INFO | False-negative cost 5.0; false-positive cost 1.0.
+INFO | Usable patients: 776
+INFO | Target counts:
+Outcome / Target
+0    505
+1    271
+INFO | Missing input cells:
+Pregnancies                25
+glucose_level (mg/dL)      39
+Blood Pressure             63
+SKIN_THICKNESS            230
+Insulin (mu U/ml)         416
+BMI                        31
+Diabetes_Pedigree_Func      0
+Age                         2
+INFO | Starting experiment 1/40.
+INFO | Random Forest | train share 45% | seed 11 | train=349 | test=427
+INFO | RF stage 1 CV log-loss: 0.47793
+INFO | RF stage 2 CV log-loss: 0.47725
+INFO | Calibration rejected: raw CV loss 0.47725 is no worse than calibrated CV loss 0.48165.
+INFO | Random Forest | share 0.45 | seed 11 | cost 45.433 | sensitivity 0.940 | specificity 0.464 | test log-loss 0.48871
+INFO | Starting experiment 2/40.
+INFO | XGBoost | train share 45% | seed 11 | train=349 | test=427
+INFO | XGB stage 1 CV log-loss: 0.51257
+INFO | XGB stage 2 CV log-loss: 0.48720
+INFO | XGBoost early stopping selected 225 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.49137 is no worse than calibrated CV loss 0.49494.
+INFO | XGBoost | share 0.45 | seed 11 | cost 47.775 | sensitivity 0.906 | specificity 0.518 | test log-loss 0.49058
+INFO | Starting experiment 3/40.
+INFO | Random Forest | train share 45% | seed 22 | train=349 | test=427
+INFO | RF stage 1 CV log-loss: 0.51891
+INFO | RF stage 2 CV log-loss: 0.51775
+INFO | Calibration rejected: raw CV loss 0.51775 is no worse than calibrated CV loss 0.53398.
+INFO | Random Forest | share 0.45 | seed 22 | cost 45.667 | sensitivity 0.953 | specificity 0.424 | test log-loss 0.48402
+INFO | Starting experiment 4/40.
+INFO | XGBoost | train share 45% | seed 22 | train=349 | test=427
+INFO | XGB stage 1 CV log-loss: 0.59104
+INFO | XGB stage 2 CV log-loss: 0.55511
+INFO | XGBoost early stopping selected 58 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.53868 is no worse than calibrated CV loss 0.54640.
+INFO | XGBoost | share 0.45 | seed 22 | cost 53.630 | sensitivity 0.966 | specificity 0.266 | test log-loss 0.48275
+INFO | Starting experiment 5/40.
+INFO | Random Forest | train share 45% | seed 33 | train=349 | test=427
+INFO | RF stage 1 CV log-loss: 0.47837
+INFO | RF stage 2 CV log-loss: 0.47837
+INFO | Calibration rejected: raw CV loss 0.47837 is no worse than calibrated CV loss 0.48374.
+INFO | Random Forest | share 0.45 | seed 33 | cost 52.225 | sensitivity 0.913 | specificity 0.432 | test log-loss 0.49025
+INFO | Starting experiment 6/40.
+INFO | XGBoost | train share 45% | seed 33 | train=349 | test=427
+INFO | XGB stage 1 CV log-loss: 0.51863
+INFO | XGB stage 2 CV log-loss: 0.48982
+INFO | XGBoost early stopping selected 186 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.49128 is no worse than calibrated CV loss 0.50923.
+INFO | XGBoost | share 0.45 | seed 33 | cost 49.883 | sensitivity 0.893 | specificity 0.522 | test log-loss 0.49196
+INFO | Starting experiment 7/40.
+INFO | Random Forest | train share 45% | seed 44 | train=349 | test=427
+INFO | RF stage 1 CV log-loss: 0.51386
+INFO | RF stage 2 CV log-loss: 0.51386
+INFO | Calibration rejected: raw CV loss 0.51386 is no worse than calibrated CV loss 0.51631.
+INFO | Random Forest | share 0.45 | seed 44 | cost 45.902 | sensitivity 0.933 | specificity 0.475 | test log-loss 0.47725
+INFO | Starting experiment 8/40.
+INFO | XGBoost | train share 45% | seed 44 | train=349 | test=427
+INFO | XGB stage 1 CV log-loss: 0.59770
+INFO | XGB stage 2 CV log-loss: 0.55444
+INFO | XGBoost early stopping selected 50 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.54353 is no worse than calibrated CV loss 0.54516.
+INFO | XGBoost | share 0.45 | seed 44 | cost 48.244 | sensitivity 0.987 | specificity 0.295 | test log-loss 0.50012
+INFO | Starting experiment 9/40.
+INFO | Random Forest | train share 45% | seed 55 | train=349 | test=427
+INFO | RF stage 1 CV log-loss: 0.47704
+INFO | RF stage 2 CV log-loss: 0.46984
+INFO | Calibration rejected: raw CV loss 0.46984 is no worse than calibrated CV loss 0.47708.
+INFO | Random Forest | share 0.45 | seed 55 | cost 51.756 | sensitivity 0.899 | specificity 0.475 | test log-loss 0.50609
+INFO | Starting experiment 10/40.
+INFO | XGBoost | train share 45% | seed 55 | train=349 | test=427
+INFO | XGB stage 1 CV log-loss: 0.54153
+INFO | XGB stage 2 CV log-loss: 0.50984
+INFO | XGBoost early stopping selected 69 boosting rounds.
+INFO | Calibration selected: calibrated CV loss 0.49356 is below raw CV loss 0.49858.
+INFO | XGBoost | share 0.45 | seed 55 | cost 50.585 | sensitivity 0.899 | specificity 0.493 | test log-loss 0.51699
+INFO | Starting experiment 11/40.
+INFO | Random Forest | train share 62% | seed 11 | train=481 | test=295
+INFO | RF stage 1 CV log-loss: 0.49493
+INFO | RF stage 2 CV log-loss: 0.49493
+INFO | Calibration rejected: raw CV loss 0.49493 is no worse than calibrated CV loss 0.49859.
+INFO | Random Forest | share 0.62 | seed 11 | cost 42.712 | sensitivity 0.951 | specificity 0.474 | test log-loss 0.46823
+INFO | Starting experiment 12/40.
+INFO | XGBoost | train share 62% | seed 11 | train=481 | test=295
+INFO | XGB stage 1 CV log-loss: 0.52290
+INFO | XGB stage 2 CV log-loss: 0.49548
+INFO | XGBoost early stopping selected 106 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.48891 is no worse than calibrated CV loss 0.50189.
+INFO | XGBoost | share 0.62 | seed 11 | cost 45.763 | sensitivity 0.942 | specificity 0.453 | test log-loss 0.46884
+INFO | Starting experiment 13/40.
+INFO | Random Forest | train share 62% | seed 22 | train=481 | test=295
+INFO | RF stage 1 CV log-loss: 0.51107
+INFO | RF stage 2 CV log-loss: 0.51107
+INFO | Calibration rejected: raw CV loss 0.51107 is no worse than calibrated CV loss 0.51969.
+INFO | Random Forest | share 0.62 | seed 22 | cost 44.068 | sensitivity 0.942 | specificity 0.479 | test log-loss 0.45884
+INFO | Starting experiment 14/40.
+INFO | XGBoost | train share 62% | seed 22 | train=481 | test=295
+INFO | XGB stage 1 CV log-loss: 0.55941
+INFO | XGB stage 2 CV log-loss: 0.52903
+INFO | XGBoost early stopping selected 87 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.51427 is no worse than calibrated CV loss 0.53010.
+INFO | XGBoost | share 0.62 | seed 22 | cost 44.746 | sensitivity 0.932 | specificity 0.495 | test log-loss 0.44258
+INFO | Starting experiment 15/40.
+INFO | Random Forest | train share 62% | seed 33 | train=481 | test=295
+INFO | RF stage 1 CV log-loss: 0.47258
+INFO | RF stage 2 CV log-loss: 0.47258
+INFO | Calibration rejected: raw CV loss 0.47258 is no worse than calibrated CV loss 0.47337.
+INFO | Random Forest | share 0.62 | seed 33 | cost 52.881 | sensitivity 0.893 | specificity 0.474 | test log-loss 0.50445
+INFO | Starting experiment 16/40.
+INFO | XGBoost | train share 62% | seed 33 | train=481 | test=295
+INFO | XGB stage 1 CV log-loss: 0.53023
+INFO | XGB stage 2 CV log-loss: 0.49786
+INFO | XGBoost early stopping selected 115 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.48232 is no worse than calibrated CV loss 0.49267.
+INFO | XGBoost | share 0.62 | seed 33 | cost 52.203 | sensitivity 0.893 | specificity 0.484 | test log-loss 0.49783
+INFO | Starting experiment 17/40.
+INFO | Random Forest | train share 62% | seed 44 | train=481 | test=295
+INFO | RF stage 1 CV log-loss: 0.48496
+INFO | RF stage 2 CV log-loss: 0.48496
+INFO | Calibration rejected: raw CV loss 0.48496 is no worse than calibrated CV loss 0.48754.
+INFO | Random Forest | share 0.62 | seed 44 | cost 43.729 | sensitivity 0.951 | specificity 0.458 | test log-loss 0.47564
+INFO | Starting experiment 18/40.
+INFO | XGBoost | train share 62% | seed 44 | train=481 | test=295
+INFO | XGB stage 1 CV log-loss: 0.51380
+INFO | XGB stage 2 CV log-loss: 0.48704
+INFO | XGBoost early stopping selected 188 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.48801 is no worse than calibrated CV loss 0.48922.
+INFO | XGBoost | share 0.62 | seed 44 | cost 45.085 | sensitivity 0.913 | specificity 0.542 | test log-loss 0.47875
+INFO | Starting experiment 19/40.
+INFO | Random Forest | train share 62% | seed 55 | train=481 | test=295
+INFO | RF stage 1 CV log-loss: 0.45924
+INFO | RF stage 2 CV log-loss: 0.45804
+INFO | Calibration rejected: raw CV loss 0.45804 is no worse than calibrated CV loss 0.46568.
+INFO | Random Forest | share 0.62 | seed 55 | cost 48.475 | sensitivity 0.932 | specificity 0.438 | test log-loss 0.50550
+INFO | Starting experiment 20/40.
+INFO | XGBoost | train share 62% | seed 55 | train=481 | test=295
+INFO | XGB stage 1 CV log-loss: 0.48732
+INFO | XGB stage 2 CV log-loss: 0.46604
+INFO | XGBoost early stopping selected 141 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.46415 is no worse than calibrated CV loss 0.47868.
+INFO | XGBoost | share 0.62 | seed 55 | cost 48.475 | sensitivity 0.903 | specificity 0.516 | test log-loss 0.49733
+INFO | Starting experiment 21/40.
+INFO | Random Forest | train share 78% | seed 11 | train=605 | test=171
+INFO | RF stage 1 CV log-loss: 0.48008
+INFO | RF stage 2 CV log-loss: 0.48008
+INFO | Calibration rejected: raw CV loss 0.48008 is no worse than calibrated CV loss 0.49104.
+INFO | Random Forest | share 0.78 | seed 11 | cost 38.596 | sensitivity 0.950 | specificity 0.541 | test log-loss 0.47391
+INFO | Starting experiment 22/40.
+INFO | XGBoost | train share 78% | seed 11 | train=605 | test=171
+INFO | XGB stage 1 CV log-loss: 0.52873
+INFO | XGB stage 2 CV log-loss: 0.49757
+INFO | XGBoost early stopping selected 150 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.49408 is no worse than calibrated CV loss 0.50814.
+INFO | XGBoost | share 0.78 | seed 11 | cost 33.333 | sensitivity 0.983 | specificity 0.532 | test log-loss 0.45897
+INFO | Starting experiment 23/40.
+INFO | Random Forest | train share 78% | seed 22 | train=605 | test=171
+INFO | RF stage 1 CV log-loss: 0.49061
+INFO | RF stage 2 CV log-loss: 0.48864
+INFO | Calibration rejected: raw CV loss 0.48864 is no worse than calibrated CV loss 0.49659.
+INFO | Random Forest | share 0.78 | seed 22 | cost 35.673 | sensitivity 0.950 | specificity 0.586 | test log-loss 0.44611
+INFO | Starting experiment 24/40.
+INFO | XGBoost | train share 78% | seed 22 | train=605 | test=171
+INFO | XGB stage 1 CV log-loss: 0.52078
+INFO | XGB stage 2 CV log-loss: 0.50228
+INFO | XGBoost early stopping selected 85 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.49229 is no worse than calibrated CV loss 0.50057.
+INFO | XGBoost | share 0.78 | seed 22 | cost 44.444 | sensitivity 0.917 | specificity 0.541 | test log-loss 0.45142
+INFO | Starting experiment 25/40.
+INFO | Random Forest | train share 78% | seed 33 | train=605 | test=171
+INFO | RF stage 1 CV log-loss: 0.49076
+INFO | RF stage 2 CV log-loss: 0.49076
+INFO | Calibration rejected: raw CV loss 0.49076 is no worse than calibrated CV loss 0.49643.
+INFO | Random Forest | share 0.78 | seed 33 | cost 42.690 | sensitivity 0.933 | specificity 0.523 | test log-loss 0.46145
+INFO | Starting experiment 26/40.
+INFO | XGBoost | train share 78% | seed 33 | train=605 | test=171
+INFO | XGB stage 1 CV log-loss: 0.50549
+INFO | XGB stage 2 CV log-loss: 0.49147
+INFO | XGBoost early stopping selected 77 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.48669 is no worse than calibrated CV loss 0.49575.
+INFO | XGBoost | share 0.78 | seed 33 | cost 50.292 | sensitivity 0.900 | specificity 0.495 | test log-loss 0.46361
+INFO | Starting experiment 27/40.
+INFO | Random Forest | train share 78% | seed 44 | train=605 | test=171
+INFO | RF stage 1 CV log-loss: 0.46265
+INFO | RF stage 2 CV log-loss: 0.46265
+INFO | Calibration rejected: raw CV loss 0.46265 is no worse than calibrated CV loss 0.46666.
+INFO | Random Forest | share 0.78 | seed 44 | cost 45.029 | sensitivity 0.950 | specificity 0.441 | test log-loss 0.50065
+INFO | Starting experiment 28/40.
+INFO | XGBoost | train share 78% | seed 44 | train=605 | test=171
+INFO | XGB stage 1 CV log-loss: 0.48224
+INFO | XGB stage 2 CV log-loss: 0.46250
+INFO | XGBoost early stopping selected 172 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.46275 is no worse than calibrated CV loss 0.48418.
+INFO | XGBoost | share 0.78 | seed 44 | cost 59.649 | sensitivity 0.833 | specificity 0.532 | test log-loss 0.53340
+INFO | Starting experiment 29/40.
+INFO | Random Forest | train share 78% | seed 55 | train=605 | test=171
+INFO | RF stage 1 CV log-loss: 0.48194
+INFO | RF stage 2 CV log-loss: 0.48114
+INFO | Calibration selected: calibrated CV loss 0.48072 is below raw CV loss 0.48114.
+INFO | Random Forest | share 0.78 | seed 55 | cost 45.029 | sensitivity 0.950 | specificity 0.441 | test log-loss 0.48878
+INFO | Starting experiment 30/40.
+INFO | XGBoost | train share 78% | seed 55 | train=605 | test=171
+INFO | XGB stage 1 CV log-loss: 0.51737
+INFO | XGB stage 2 CV log-loss: 0.49717
+INFO | XGBoost early stopping selected 118 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.49101 is no worse than calibrated CV loss 0.49586.
+INFO | XGBoost | share 0.78 | seed 55 | cost 42.105 | sensitivity 0.950 | specificity 0.486 | test log-loss 0.47039
+INFO | Starting experiment 31/40.
+INFO | Random Forest | train share 88% | seed 11 | train=682 | test=94
+INFO | RF stage 1 CV log-loss: 0.48304
+INFO | RF stage 2 CV log-loss: 0.48304
+INFO | Calibration rejected: raw CV loss 0.48304 is no worse than calibrated CV loss 0.48569.
+INFO | Random Forest | share 0.88 | seed 11 | cost 45.745 | sensitivity 0.939 | specificity 0.459 | test log-loss 0.48724
+INFO | Starting experiment 32/40.
+INFO | XGBoost | train share 88% | seed 11 | train=682 | test=94
+INFO | XGB stage 1 CV log-loss: 0.51061
+INFO | XGB stage 2 CV log-loss: 0.49052
+INFO | XGBoost early stopping selected 65 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.49234 is no worse than calibrated CV loss 0.49290.
+INFO | XGBoost | share 0.88 | seed 11 | cost 46.809 | sensitivity 1.000 | specificity 0.279 | test log-loss 0.47457
+INFO | Starting experiment 33/40.
+INFO | Random Forest | train share 88% | seed 22 | train=682 | test=94
+INFO | RF stage 1 CV log-loss: 0.48232
+INFO | RF stage 2 CV log-loss: 0.48232
+INFO | Calibration rejected: raw CV loss 0.48232 is no worse than calibrated CV loss 0.48811.
+INFO | Random Forest | share 0.88 | seed 22 | cost 39.362 | sensitivity 0.939 | specificity 0.557 | test log-loss 0.45209
+INFO | Starting experiment 34/40.
+INFO | XGBoost | train share 88% | seed 22 | train=682 | test=94
+INFO | XGB stage 1 CV log-loss: 0.51711
+INFO | XGB stage 2 CV log-loss: 0.49098
+INFO | XGBoost early stopping selected 89 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.48611 is no worse than calibrated CV loss 0.49023.
+INFO | XGBoost | share 0.88 | seed 22 | cost 45.745 | sensitivity 0.909 | specificity 0.541 | test log-loss 0.45676
+INFO | Starting experiment 35/40.
+INFO | Random Forest | train share 88% | seed 33 | train=682 | test=94
+INFO | RF stage 1 CV log-loss: 0.48476
+INFO | RF stage 2 CV log-loss: 0.48476
+INFO | Calibration rejected: raw CV loss 0.48476 is no worse than calibrated CV loss 0.49045.
+INFO | Random Forest | share 0.88 | seed 33 | cost 43.617 | sensitivity 0.939 | specificity 0.492 | test log-loss 0.45859
+INFO | Starting experiment 36/40.
+INFO | XGBoost | train share 88% | seed 33 | train=682 | test=94
+INFO | XGB stage 1 CV log-loss: 0.50593
+INFO | XGB stage 2 CV log-loss: 0.48739
+INFO | XGBoost early stopping selected 153 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.48407 is no worse than calibrated CV loss 0.49654.
+INFO | XGBoost | share 0.88 | seed 33 | cost 50.000 | sensitivity 0.879 | specificity 0.557 | test log-loss 0.47616
+INFO | Starting experiment 37/40.
+INFO | Random Forest | train share 88% | seed 44 | train=682 | test=94
+INFO | RF stage 1 CV log-loss: 0.47438
+INFO | RF stage 2 CV log-loss: 0.47438
+INFO | Calibration rejected: raw CV loss 0.47438 is no worse than calibrated CV loss 0.48393.
+INFO | Random Forest | share 0.88 | seed 44 | cost 48.936 | sensitivity 0.939 | specificity 0.410 | test log-loss 0.48264
+INFO | Starting experiment 38/40.
+INFO | XGBoost | train share 88% | seed 44 | train=682 | test=94
+INFO | XGB stage 1 CV log-loss: 0.48183
+INFO | XGB stage 2 CV log-loss: 0.46399
+INFO | XGBoost early stopping selected 81 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.46931 is no worse than calibrated CV loss 0.47448.
+INFO | XGBoost | share 0.88 | seed 44 | cost 42.553 | sensitivity 0.970 | specificity 0.426 | test log-loss 0.51599
+INFO | Starting experiment 39/40.
+INFO | Random Forest | train share 88% | seed 55 | train=682 | test=94
+INFO | RF stage 1 CV log-loss: 0.48699
+INFO | RF stage 2 CV log-loss: 0.48699
+INFO | Calibration rejected: raw CV loss 0.48699 is no worse than calibrated CV loss 0.48872.
+INFO | Random Forest | share 0.88 | seed 55 | cost 39.362 | sensitivity 0.970 | specificity 0.475 | test log-loss 0.43461
+INFO | Starting experiment 40/40.
+INFO | XGBoost | train share 88% | seed 55 | train=682 | test=94
+INFO | XGB stage 1 CV log-loss: 0.52156
+INFO | XGB stage 2 CV log-loss: 0.49172
+INFO | XGBoost early stopping selected 113 boosting rounds.
+INFO | Calibration rejected: raw CV loss 0.48795 is no worse than calibrated CV loss 0.49230.
+INFO | XGBoost | share 0.88 | seed 55 | cost 36.170 | sensitivity 0.970 | specificity 0.525 | test log-loss 0.44922
+INFO | Saved 40 experiment rows to metrics.csv.
+INFO | Mean and standard deviation by share:
+                             net_benefit           net_benefit_everyone      net_benefit_nobody      cost_per_100           sensitivity           specificity           matthews_corrcoef             roc_auc            log_loss           brier_score           train_log_loss           validation_log_loss          
+                                    mean       std                 mean  std               mean  std         mean       std        mean       std        mean       std              mean       std      mean       std      mean       std        mean       std           mean       std                mean       std
+model         training_share                                                                                                                                                                                                                                                                                            
+Random Forest 0.45              0.252553  0.006943             0.218735  0.0                0.0  0.0    48.196721  3.471260    0.927517  0.021435    0.453957  0.024184          0.389809  0.024833  0.823427  0.014699  0.489264  0.010680    0.162331  0.005802       0.271442  0.048599            0.489264  0.010680
+              0.62              0.256407  0.008514             0.218983  0.0                0.0  0.0    46.372881  4.256904    0.933981  0.024175    0.464583  0.017037          0.405740  0.029057  0.826072  0.023855  0.482533  0.021339    0.160116  0.010278       0.307403  0.038772            0.482533  0.021339
+              0.78              0.268070  0.008287             0.221053  0.0                0.0  0.0    41.403509  4.143389    0.946667  0.007454    0.506306  0.063512          0.454464  0.050577  0.835736  0.016639  0.474181  0.021585    0.157292  0.009280       0.292072  0.052787            0.474181  0.021585
+              0.88              0.264255  0.008295             0.221277  0.0                0.0  0.0    43.404255  4.147572    0.945455  0.013552    0.478689  0.053624          0.430841  0.045545  0.842822  0.018500  0.463035  0.021894    0.152632  0.010673       0.279279  0.049488            0.463035  0.021894
+XGBoost       0.45              0.248899  0.004644             0.218735  0.0                0.0  0.0    50.023419  2.321929    0.930201  0.043131    0.418705  0.126989          0.367888  0.055528  0.823389  0.015546  0.496479  0.013017    0.164157  0.006146       0.401004  0.055876            0.496479  0.013017
+              0.62              0.254644  0.006262             0.218983  0.0                0.0  0.0    47.254237  3.130780    0.916505  0.020132    0.497917  0.033268          0.413707  0.025729  0.832251  0.021816  0.477065  0.022924    0.157809  0.010444       0.388507  0.025220            0.477065  0.022924
+              0.78              0.258947  0.019564             0.221053  0.0                0.0  0.0    45.964912  9.782002    0.916667  0.056519    0.517117  0.024341          0.431044  0.060516  0.834985  0.024550  0.475559  0.033062    0.157106  0.012808       0.397366  0.020136            0.475559  0.033062
+              0.88              0.262553  0.010488             0.221277  0.0                0.0  0.0    44.255319  5.244152    0.945455  0.049793    0.465574  0.116266          0.424735  0.053493  0.842474  0.018518  0.474541  0.025873    0.155664  0.010968       0.416436  0.020876            0.474541  0.025873
+INFO | Saved 05_confusion_matrices.png
+INFO | Saved 06_decision_curves.png
+INFO | Saved 08_metrics_by_training_share.png
+INFO | Saved 09_reliability_random_forest.png
+INFO | Saved 09_reliability_xgboost.png
+INFO | Saved 11_forest_partial_dependence.png
+INFO | Saved 07_xgb_learning_curve.png
+INFO | Saved XGBoost native feature-contribution summary.
+INFO | Overall model comparison:
+               mean_cost   sd_cost  mean_net_benefit  mean_sensitivity  mean_specificity  mean_log_loss  mean_brier  mean_train_loss  mean_validation_loss
+model                                                                                                                                                     
+Random Forest  44.844342  4.563032          0.260321          0.938405          0.475884       0.477253    0.158093         0.287549              0.477253
+XGBoost        46.874472  5.814067          0.256261          0.927207          0.474828       0.480911    0.158684         0.400828              0.480911
+INFO | =================================================================
+INFO | FINAL MODEL RECOMMENDATION
+INFO | Selected by mean cost per 100, then test log-loss: Random Forest
+INFO | Mean cost per 100: 44.844 (SD 4.563)
+INFO | Mean net benefit: 0.26032
+INFO | Mean sensitivity: 0.9384
+INFO | Mean specificity: 0.4759
+INFO | Mean test log-loss: 0.47725
+INFO | Mean Brier score: 0.15809
+INFO | Mean training log-loss: 0.28755
+INFO | Mean validation/test log-loss: 0.47725
+INFO | =================================================================
+INFO | Training share controls how many patients are available for preprocessing, tuning and fitting. Larger shares leave fewer patients for held-out validation/test assessment.
+INFO | Repeated held-out predictions are pooled for confusion matrices and decision curves. A patient may appear in more than one test split.
+INFO | Model comparison completed.

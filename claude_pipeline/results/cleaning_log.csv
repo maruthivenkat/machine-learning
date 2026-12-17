@@ -1,0 +1,10 @@
+column,cells,unchanged,converted,missing_placeholder,missing_empty,missing_sentinel,missing_zero,missing_implausible,missing_unparseable,missing_total
+pregnancies,776,708,43,25,0,0,0,0,0,25
+glucose,776,671,66,34,0,0,5,0,0,39
+blood_pressure,776,648,65,21,0,9,33,0,0,63
+skin_thickness,776,546,0,0,0,0,230,0,0,230
+insulin,776,360,0,47,0,0,369,0,0,416
+bmi,776,661,84,21,0,0,10,0,0,31
+pedigree,776,657,119,0,0,0,0,0,0,0
+age,776,774,0,0,0,0,0,2,0,2
+outcome,776,450,326,0,0,0,0,0,0,0
